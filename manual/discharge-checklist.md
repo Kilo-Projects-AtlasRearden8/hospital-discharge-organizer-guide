@@ -67,7 +67,4 @@ Emergency (911 or local emergency number)
 
 ---
 
-**Education only, not medical advice.** This checklist is published by Asdale
-Dynamics, LLC. Always follow the specific instructions given by the patient's
-doctor, nurse, pharmacist, or discharge planner. In a medical emergency, call
-911 or your local emergency number.
+**Education only, not medical advice.** This checklist is published by Asdale Dynamics, LLC. Always follow the specific instructions given by the patient's doctor, nurse, pharmacist, or discharge planner. In a medical emergency, call 911 or your local emergency number.

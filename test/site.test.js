@@ -77,11 +77,38 @@ test("manual has 3+ docs totaling 3000+ words", () => {
   assert.ok(words >= 3000, `manual has only ${words} words, need 3000+`);
 });
 
-test("printable checklist exists", () => {
+test("manual markdown files contain education-only disclaimer", () => {
+  const docs = [
+    "manual/getting-started.md",
+    "manual/discharge-checklist.md",
+    "manual/medications.md",
+    "manual/appointments.md",
+    "manual/warning-signs.md",
+  ];
+  docs.forEach((doc) => {
+    const content = read(doc);
+    assert.ok(
+      /not medical advice/i.test(content),
+      `${doc} missing education-only disclaimer`
+    );
+    assert.ok(
+      /Asdale Dynamics, LLC/.test(content),
+      `${doc} missing Asdale Dynamics, LLC credit`
+    );
+  });
+});
+
+test("printable checklist exists with checkbox items", () => {
   assert.ok(
     exists("manual/discharge-checklist.md") || exists("site/checklist.html"),
     "printable checklist missing"
   );
+  const checklist = read("site/checklist.html");
+  assert.ok(
+    /type="checkbox"/.test(checklist),
+    "checklist.html missing checkbox inputs"
+  );
+  assert.ok(checklist.length > 0, "checklist.html is empty");
 });
 
 test("static HTML site pages exist", () => {
@@ -135,6 +162,10 @@ test("education-only disclaimer present on site pages", () => {
       /not medical advice/i.test(content),
       `${page} missing education-only disclaimer`
     );
+    assert.ok(
+      /Asdale Dynamics, LLC/.test(content),
+      `${page} missing Asdale Dynamics, LLC credit`
+    );
   });
 });
 
@@ -155,6 +186,7 @@ test("no stubs, TODOs, or placeholder content in code and guides", () => {
     "site/appointments.html",
     "site/warning-signs.html",
     "site/getting-started.html",
+    "STATUS.md",
   ];
   files.forEach((file) => {
     const content = read(file);
@@ -162,5 +194,30 @@ test("no stubs, TODOs, or placeholder content in code and guides", () => {
       !/\bTODO\b|\bSTUB\b|Lorem ipsum/gi.test(content),
       `${file} contains stub/TODO/placeholder content`
     );
+  });
+});
+
+test("site covers all four required tracking areas", () => {
+  const areas = {
+    "discharge instructions": ["discharge", "after-visit"],
+    "follow-up appointments": ["appointment", "follow-up"],
+    "new prescriptions": ["prescription", "medication", "medicine"],
+    "warning signs": ["warning sign", "symptom"],
+  };
+  const pages = [
+    "site/index.html",
+    "site/checklist.html",
+    "site/medications.html",
+    "site/appointments.html",
+    "site/warning-signs.html",
+    "site/getting-started.html",
+  ];
+  let allContent = "";
+  pages.forEach((page) => {
+    allContent += " " + read(page).toLowerCase();
+  });
+  Object.entries(areas).forEach(([area, keywords]) => {
+    const found = keywords.some((k) => allContent.includes(k.toLowerCase()));
+    assert.ok(found, `site does not cover tracking area: ${area}`);
   });
 });
