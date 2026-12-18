@@ -1,0 +1,17 @@
+{
+  "name": "hospital-discharge-organizer-guide",
+  "version": "1.0.0",
+  "description": "Education-only markdown manual and static HTML site helping families and caregivers track hospital discharge instructions, follow-up appointments, new prescriptions, and warning signs. Printable checklist included. Not medical advice.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

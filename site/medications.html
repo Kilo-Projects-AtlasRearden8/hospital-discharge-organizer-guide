@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medications and Prescriptions — Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Medications and Prescriptions</h1>
+  <p>Track every new prescription the patient leaves the hospital with.</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">Getting started</a>
+    <a href="checklist.html">Printable checklist</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="warning-signs.html">Warning signs</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Before you leave the hospital, ask</h2>
+  <ul>
+    <li>What is the name of each new medicine?</li>
+    <li>What is each medicine for?</li>
+    <li>How much is each dose, and how often is it taken?</li>
+    <li>Is it taken with food or on an empty stomach?</li>
+    <li>What time of day should it be taken?</li>
+    <li>How many days should the patient take it?</li>
+    <li>What side effects should we watch for?</li>
+    <li>What should we do if a dose is missed?</li>
+    <li>Does this medicine interact with anything the patient already takes?</li>
+    <li>Which pharmacy should fill it?</li>
+  </ul>
+
+  <h2>New prescription tracker</h2>
+  <p>Drafts are saved in your browser only. Nothing is sent anywhere.</p>
+  <form id="tracker-medications">
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Medicine name</label>
+        <input type="text" name="name-1" placeholder="e.g. Blood thinner">
+      </div>
+      <div class="field-group">
+        <label>What it is for</label>
+        <input type="text" name="purpose-1" placeholder="e.g. Prevent clots after surgery">
+      </div>
+      <div class="field-group">
+        <label>Dose</label>
+        <input type="text" name="dose-1" placeholder="e.g. 1 tablet">
+      </div>
+      <div class="field-group">
+        <label>How often</label>
+        <input type="text" name="frequency-1" placeholder="e.g. Once daily">
+      </div>
+      <div class="field-group">
+        <label>Time of day</label>
+        <input type="text" name="time-1" placeholder="e.g. 8:00 AM">
+      </div>
+      <div class="field-group">
+        <label>Prescribed by</label>
+        <input type="text" name="prescriber-1" placeholder="e.g. Dr. Alvarez">
+      </div>
+      <div class="field-group">
+        <label>Start date</label>
+        <input type="text" name="start-1" placeholder="e.g. Today">
+      </div>
+    </div>
+
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Medicine name</label>
+        <input type="text" name="name-2" placeholder="e.g. Pain medicine">
+      </div>
+      <div class="field-group">
+        <label>What it is for</label>
+        <input type="text" name="purpose-2" placeholder="e.g. Manage post-surgery pain">
+      </div>
+      <div class="field-group">
+        <label>Dose</label>
+        <input type="text" name="dose-2" placeholder="e.g. 1 tablet">
+      </div>
+      <div class="field-group">
+        <label>How often</label>
+        <input type="text" name="frequency-2" placeholder="e.g. Every 6 hours as needed">
+      </div>
+      <div class="field-group">
+        <label>Time of day</label>
+        <input type="text" name="time-2" placeholder="e.g. As needed">
+      </div>
+      <div class="field-group">
+        <label>Prescribed by</label>
+        <input type="text" name="prescriber-2" placeholder="e.g. Dr. Alvarez">
+      </div>
+      <div class="field-group">
+        <label>Start date</label>
+        <input type="text" name="start-2" placeholder="e.g. Today">
+      </div>
+    </div>
+
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Medicine name</label>
+        <input type="text" name="name-3" placeholder="Optional third medicine">
+      </div>
+      <div class="field-group">
+        <label>What it is for</label>
+        <input type="text" name="purpose-3">
+      </div>
+      <div class="field-group">
+        <label>Dose</label>
+        <input type="text" name="dose-3">
+      </div>
+      <div class="field-group">
+        <label>How often</label>
+        <input type="text" name="frequency-3">
+      </div>
+      <div class="field-group">
+        <label>Time of day</label>
+        <input type="text" name="time-3">
+      </div>
+      <div class="field-group">
+        <label>Prescribed by</label>
+        <input type="text" name="prescriber-3">
+      </div>
+      <div class="field-group">
+        <label>Start date</label>
+        <input type="text" name="start-3">
+      </div>
+    </div>
+
+    <button type="button" id="clear-medications">Clear tracker</button>
+  </form>
+
+  <div class="callout">
+    <strong>Medicine safety basics:</strong> Take each medicine exactly as
+    directed on the label. Do not stop or change a dose without asking the care
+    team or pharmacist first. Use one pharmacy when possible. Keep medicines
+    out of reach of children and pets. Never share prescription medicines with
+    another person.
+  </div>
+
+  <div class="disclaimer">
+    <strong>Education only, not medical advice.</strong> Published by Asdale
+    Dynamics, LLC. Always follow the specific directions on the medicine labels
+    and from the patient's doctor, nurse, pharmacist, or discharge planner. In
+    a medical emergency, call 911 or your local emergency number.
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC. Education only, not medical advice.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow-Up Appointments — Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Follow-Up Appointments</h1>
+  <p>Track every follow-up visit after discharge: surgeon, primary care,
+  therapy, labs, and imaging.</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="getting-started.html">Getting started</a>
+    <a href="checklist.html">Printable checklist</a>
+    <a href="medications.html">Medications</a>
+    <a href="warning-signs.html">Warning signs</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Before you leave the hospital, ask</h2>
+  <ul>
+    <li>Which follow-up appointments are already scheduled?</li>
+    <li>What is the date, time, and location of each one?</li>
+    <li>Who is the patient seeing &mdash; surgeon, primary doctor, specialist, or therapist?</li>
+    <li>What is the phone number of each office?</li>
+    <li>What should the patient bring to each visit?</li>
+    <li>Does the patient need a referral for any of these visits?</li>
+    <li>Is transportation needed, and who can provide it?</li>
+  </ul>
+
+  <h2>Appointment tracker</h2>
+  <p>Drafts are saved in your browser only. Nothing is sent anywhere.</p>
+  <form id="tracker-appointments">
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Date</label>
+        <input type="text" name="date-1" placeholder="e.g. Two weeks from discharge">
+      </div>
+      <div class="field-group">
+        <label>Time</label>
+        <input type="text" name="time-1" placeholder="e.g. 10:00 AM">
+      </div>
+      <div class="field-group">
+        <label>Provider</label>
+        <input type="text" name="provider-1" placeholder="e.g. Dr. Alvarez">
+      </div>
+      <div class="field-group">
+        <label>Type of visit</label>
+        <input type="text" name="type-1" placeholder="e.g. Surgeon follow-up">
+      </div>
+      <div class="field-group">
+        <label>Location</label>
+        <input type="text" name="location-1" placeholder="e.g. Main clinic, 2nd floor">
+      </div>
+      <div class="field-group">
+        <label>Phone</label>
+        <input type="text" name="phone-1" placeholder="e.g. 555-0100">
+      </div>
+      <div class="field-group">
+        <label>What to bring</label>
+        <input type="text" name="bring-1" placeholder="e.g. Discharge papers, medicine list">
+      </div>
+    </div>
+
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Date</label>
+        <input type="text" name="date-2">
+      </div>
+      <div class="field-group">
+        <label>Time</label>
+        <input type="text" name="time-2">
+      </div>
+      <div class="field-group">
+        <label>Provider</label>
+        <input type="text" name="provider-2">
+      </div>
+      <div class="field-group">
+        <label>Type of visit</label>
+        <input type="text" name="type-2">
+      </div>
+      <div class="field-group">
+        <label>Location</label>
+        <input type="text" name="location-2">
+      </div>
+      <div class="field-group">
+        <label>Phone</label>
+        <input type="text" name="phone-2">
+      </div>
+      <div class="field-group">
+        <label>What to bring</label>
+        <input type="text" name="bring-2">
+      </div>
+    </div>
+
+    <div class="full-width-grid">
+      <div class="field-group">
+        <label>Date</label>
+        <input type="text" name="date-3">
+      </div>
+      <div class="field-group">
+        <label>Time</label>
+        <input type="text" name="time-3">
+      </div>
+      <div class="field-group">
+        <label>Provider</label>
+        <input type="text" name="provider-3">
+      </div>
+      <div class="field-group">
+        <label>Type of visit</label>
+        <input type="text" name="type-3">
+      </div>
+      <div class="field-group">
+        <label>Location</label>
+        <input type="text" name="location-3">
+      </div>
+      <div class="field-group">
+        <label>Phone</label>
+        <input type="text" name="phone-3">
+      </div>
+      <div class="field-group">
+        <label>What to bring</label>
+        <input type="text" name="bring-3">
+      </div>
+    </div>
+
+    <button type="button" id="clear-appointments">Clear tracker</button>
+  </form>
+
+  <div class="callout">
+    <strong>Before each appointment:</strong> confirm the visit the day before,
+    write down new symptoms or side effects, bring the discharge paperwork and
+    full medicine list, bring your questions, and bring insurance card and photo
+    ID.
+  </div>
+
+  <div class="disclaimer">
+    <strong>Education only, not medical advice.</strong> Published by Asdale
+    Dynamics, LLC. Always follow the appointment instructions given by the
+    patient's care team. If the patient cannot make an appointment, call the
+    office as soon as possible to reschedule. In a medical emergency, call 911
+    or your local emergency number.
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 Asdale Dynamics, LLC. Education only, not medical advice.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
